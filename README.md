@@ -118,6 +118,7 @@ Experienced in architecting cross-platform apps with **Flutter**, modern reactiv
 - 📦 **Infrastructure as Code & Declarative Environments:** Deterministic multi-stage Docker containerization, 12-factor configuration parity, and immutable deployment artifacts across environments.
 - 🔄 **Resilient State Machines & Idempotency:** Deterministic finite-state-machine (FSM) lifecycles, ACID transaction boundaries, and idempotent mutation handlers to prevent duplicate execution and race conditions.
 - 📜 **API Contract Governance & Schema Validation:** Strict boundary validation (Zod/Pydantic), versioned OpenAPI specifications, and fail-fast payload sanitization at every service ingress.
+- 🔐 **Secrets Management & Least-Privilege Access:** Environment-isolated secret injection, short-lived scoped tokens, and strict RBAC enforcement across services and CI/CD runners.
 
 ---
 
