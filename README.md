@@ -121,6 +121,7 @@ Experienced in architecting cross-platform apps with **Flutter**, modern reactiv
 - 🔐 **Secrets Management & Least-Privilege Access:** Environment-isolated secret injection, short-lived scoped tokens, and strict RBAC enforcement across services and CI/CD runners.
 - 🗄️ **Database Resilience & Migration Safety:** Version-controlled forward-only schema migrations, indexed spatial/relational queries, and zero-downtime rollback readiness.
 - 🚦 **Graceful Degradation & Fault Isolation:** Circuit-breaker patterns, bounded retries with exponential backoff, and fallback states to keep core user journeys available under partial failures.
+- 🔍 **Supply-Chain & Dependency Hygiene:** Automated vulnerability scanning, pinned lockfiles, and minimal third-party attack surface across frontend, mobile, and backend builds.
 
 ---
 
