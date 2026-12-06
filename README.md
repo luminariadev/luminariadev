@@ -122,6 +122,7 @@ Experienced in architecting cross-platform apps with **Flutter**, modern reactiv
 - 🗄️ **Database Resilience & Migration Safety:** Version-controlled forward-only schema migrations, indexed spatial/relational queries, and zero-downtime rollback readiness.
 - 🚦 **Graceful Degradation & Fault Isolation:** Circuit-breaker patterns, bounded retries with exponential backoff, and fallback states to keep core user journeys available under partial failures.
 - 🔍 **Supply-Chain & Dependency Hygiene:** Automated vulnerability scanning, pinned lockfiles, and minimal third-party attack surface across frontend, mobile, and backend builds.
+- 🎯 **Event-Driven Decoupling & Async Workflows:** Asynchronous job queues, webhook signature verification, and outbox-pattern reliability for non-blocking background processing.
 
 ---
 
