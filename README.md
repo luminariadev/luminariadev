@@ -123,6 +123,7 @@ Experienced in architecting cross-platform apps with **Flutter**, modern reactiv
 - 🚦 **Graceful Degradation & Fault Isolation:** Circuit-breaker patterns, bounded retries with exponential backoff, and fallback states to keep core user journeys available under partial failures.
 - 🔍 **Supply-Chain & Dependency Hygiene:** Automated vulnerability scanning, pinned lockfiles, and minimal third-party attack surface across frontend, mobile, and backend builds.
 - 🎯 **Event-Driven Decoupling & Async Workflows:** Asynchronous job queues, webhook signature verification, and outbox-pattern reliability for non-blocking background processing.
+- 🧭 **Distributed Tracing & Telemetry Correlation:** End-to-end request correlation IDs, OpenTelemetry instrumentation, and latency budgeting across client, gateway, and datastore layers.
 
 ---
 
