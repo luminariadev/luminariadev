@@ -125,6 +125,7 @@ Experienced in architecting cross-platform apps with **Flutter**, modern reactiv
 - 🎯 **Event-Driven Decoupling & Async Workflows:** Asynchronous job queues, webhook signature verification, and outbox-pattern reliability for non-blocking background processing.
 - 🧭 **Distributed Tracing & Telemetry Correlation:** End-to-end request correlation IDs, OpenTelemetry instrumentation, and latency budgeting across client, gateway, and datastore layers.
 - ♿ **Accessibility & Inclusive UX Engineering:** Semantic HTML landmarks, keyboard-navigable controls, WCAG AA contrast compliance, and screen-reader-friendly mobile semantics.
+- 🚀 **Progressive Delivery & Feature Flagging:** Trunk-based integration, canary rollouts, and runtime feature toggles for safe, reversible production releases.
 
 ---
 
