@@ -126,6 +126,7 @@ Experienced in architecting cross-platform apps with **Flutter**, modern reactiv
 - 🧭 **Distributed Tracing & Telemetry Correlation:** End-to-end request correlation IDs, OpenTelemetry instrumentation, and latency budgeting across client, gateway, and datastore layers.
 - ♿ **Accessibility & Inclusive UX Engineering:** Semantic HTML landmarks, keyboard-navigable controls, WCAG AA contrast compliance, and screen-reader-friendly mobile semantics.
 - 🚀 **Progressive Delivery & Feature Flagging:** Trunk-based integration, canary rollouts, and runtime feature toggles for safe, reversible production releases.
+- 🧠 **Deterministic AI & Guardrail Engineering:** Structured schema-constrained outputs, prompt-injection sanitization, and human-in-the-loop checkpoints for autonomous agent workflows.
 
 ---
 
