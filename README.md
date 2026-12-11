@@ -128,6 +128,7 @@ Experienced in architecting cross-platform apps with **Flutter**, modern reactiv
 - 🚀 **Progressive Delivery & Feature Flagging:** Trunk-based integration, canary rollouts, and runtime feature toggles for safe, reversible production releases.
 - 🧠 **Deterministic AI & Guardrail Engineering:** Structured schema-constrained outputs, prompt-injection sanitization, and human-in-the-loop checkpoints for autonomous agent workflows.
 - ⚖️ **FinTech & Escrow Consistency:** Double-entry ledger invariants, atomic balance locks, and reconciliation checks to guarantee zero-drift financial state.
+- 📡 **Offline-First & Optimistic Synchronization:** Local SQLite persistence queues, conflict-aware delta sync, and optimistic UI updates for resilient mobile experiences under flaky networks.
 
 ---
 
