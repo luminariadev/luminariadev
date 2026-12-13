@@ -129,6 +129,7 @@ Experienced in architecting cross-platform apps with **Flutter**, modern reactiv
 - 🧠 **Deterministic AI & Guardrail Engineering:** Structured schema-constrained outputs, prompt-injection sanitization, and human-in-the-loop checkpoints for autonomous agent workflows.
 - ⚖️ **FinTech & Escrow Consistency:** Double-entry ledger invariants, atomic balance locks, and reconciliation checks to guarantee zero-drift financial state.
 - 📡 **Offline-First & Optimistic Synchronization:** Local SQLite persistence queues, conflict-aware delta sync, and optimistic UI updates for resilient mobile experiences under flaky networks.
+- 🧹 **Clean Code & Maintainable Refactoring:** Single-responsibility modules, explicit error boundaries, and continuous technical-debt reduction without over-engineering.
 
 ---
 
