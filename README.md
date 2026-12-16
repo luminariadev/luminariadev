@@ -133,6 +133,7 @@ Experienced in architecting cross-platform apps with **Flutter**, modern reactiv
 - 🛡️ **Defense-in-Depth Rate Limiting & Abuse Prevention:** Multi-layer throttling at edge and application boundaries, sliding-window quotas, and anomaly-aware request filtering.
 - 📍 **Geospatial & Hyperlocal Indexing:** Spatial R-Tree/GiST indexing with PostGIS, radius-bounded proximity queries, and coordinate precision privacy masking.
 - 🔏 **Cryptographic Integrity & Payload Signing:** HMAC-SHA256 webhook verification, tamper-evident token signatures, and strict constant-time secret comparison.
+- ⏱️ **SLA-Driven Caching & Edge Invalidation:** Multi-tier cache hierarchies (CDN, Redis, in-memory), stale-while-revalidate policies, and tag-based cache invalidation.
 
 ---
 
