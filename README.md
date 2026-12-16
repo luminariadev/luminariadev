@@ -132,6 +132,7 @@ Experienced in architecting cross-platform apps with **Flutter**, modern reactiv
 - 🧹 **Clean Code & Maintainable Refactoring:** Single-responsibility modules, explicit error boundaries, and continuous technical-debt reduction without over-engineering.
 - 🛡️ **Defense-in-Depth Rate Limiting & Abuse Prevention:** Multi-layer throttling at edge and application boundaries, sliding-window quotas, and anomaly-aware request filtering.
 - 📍 **Geospatial & Hyperlocal Indexing:** Spatial R-Tree/GiST indexing with PostGIS, radius-bounded proximity queries, and coordinate precision privacy masking.
+- 🔏 **Cryptographic Integrity & Payload Signing:** HMAC-SHA256 webhook verification, tamper-evident token signatures, and strict constant-time secret comparison.
 
 ---
 
