@@ -136,6 +136,7 @@ Experienced in architecting cross-platform apps with **Flutter**, modern reactiv
 - ⏱️ **SLA-Driven Caching & Edge Invalidation:** Multi-tier cache hierarchies (CDN, Redis, in-memory), stale-while-revalidate policies, and tag-based cache invalidation.
 - 🔄 **Zero-Downtime Blue/Green Deployments:** Health-check gated traffic cutovers, graceful SIGTERM connection draining, and instant rollback capability for uninterrupted availability.
 - 📈 **Capacity Planning & Resource Budgeting:** Explicit connection-pool sizing, memory-bounded stream processing, and proactive bottleneck profiling under load.
+- 🧩 **Modular Monolith & Evolutionary Boundaries:** Cohesive domain modules with explicit internal interfaces, enabling independent scaling or service extraction only when justified.
 
 ---
 
