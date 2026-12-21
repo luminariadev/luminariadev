@@ -138,6 +138,7 @@ Experienced in architecting cross-platform apps with **Flutter**, modern reactiv
 - 📈 **Capacity Planning & Resource Budgeting:** Explicit connection-pool sizing, memory-bounded stream processing, and proactive bottleneck profiling under load.
 - 🧩 **Modular Monolith & Evolutionary Boundaries:** Cohesive domain modules with explicit internal interfaces, enabling independent scaling or service extraction only when justified.
 - 🛟 **Disaster Recovery & Automated Backup Drills:** Scheduled encrypted snapshots, point-in-time recovery (PITR) verification, and documented RPO/RTO runbooks.
+- 🕵️ **Privacy by Design & Data Minimization:** PII redaction in logs, strict retention policies, and purpose-scoped data collection aligned with modern privacy standards.
 
 ---
 
