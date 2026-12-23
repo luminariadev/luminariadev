@@ -139,6 +139,7 @@ Experienced in architecting cross-platform apps with **Flutter**, modern reactiv
 - 🧩 **Modular Monolith & Evolutionary Boundaries:** Cohesive domain modules with explicit internal interfaces, enabling independent scaling or service extraction only when justified.
 - 🛟 **Disaster Recovery & Automated Backup Drills:** Scheduled encrypted snapshots, point-in-time recovery (PITR) verification, and documented RPO/RTO runbooks.
 - 🕵️ **Privacy by Design & Data Minimization:** PII redaction in logs, strict retention policies, and purpose-scoped data collection aligned with modern privacy standards.
+- 🚨 **Incident Response & Blameless Postmortems:** Defined severity tiers, rapid containment playbooks, and root-cause analysis to turn every outage into systemic resilience.
 
 ---
 
