@@ -140,6 +140,7 @@ Experienced in architecting cross-platform apps with **Flutter**, modern reactiv
 - 🛟 **Disaster Recovery & Automated Backup Drills:** Scheduled encrypted snapshots, point-in-time recovery (PITR) verification, and documented RPO/RTO runbooks.
 - 🕵️ **Privacy by Design & Data Minimization:** PII redaction in logs, strict retention policies, and purpose-scoped data collection aligned with modern privacy standards.
 - 🚨 **Incident Response & Blameless Postmortems:** Defined severity tiers, rapid containment playbooks, and root-cause analysis to turn every outage into systemic resilience.
+- 📝 **Living Documentation & Architecture Decision Records (ADRs):** Versioned decision logs, auto-synced API specs, and concise runbooks kept alongside source code.
 
 ---
 
