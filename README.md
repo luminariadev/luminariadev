@@ -107,40 +107,14 @@ Experienced in architecting cross-platform apps with **Flutter**, modern reactiv
 
 ---
 
-## 📐 Engineering Principles & Architectural Standards
+## 📐 Engineering Principles & Standards
 
-- 🏗️ **Clean Architecture & Domain-Driven Design (DDD):** Strict separation of concerns across Presentation, Domain, and Data layers in mobile and backend ecosystems.
-- 🛡️ **Zero-Trust Security & OWASP Hardening:** 100% Parameterized queries (AST-verified zero SQLi), bcrypt salt-10 password hashing, strict rate-limiting, and state-machine-enforced authorization.
-- 🌐 **Modern Edge & Network Ingress:** Cloudflare Tunneling for secure zero-open-port reverse proxying, TLSv1.3 encryption, and resilient multi-device client communication.
-- ⚡ **Performance & SRE:** 90-120Hz smooth animations, tree-shaken minimal binary releases, automated CI/CD testing gates, and clean-slate reproducible database seeding.
-- 📊 **Observability & Immutable Audit Trail:** Structured JSON logging, real-time transaction event streaming, and tamper-resistant audit logs (`audit_logs`) for non-repudiation.
-- 🧪 **Automated Testing & Quality Gates:** Comprehensive test pyramid coverage (Unit, Widget, and Contract Integration tests) with zero-tolerance for regression failures.
-- 📦 **Infrastructure as Code & Declarative Environments:** Deterministic multi-stage Docker containerization, 12-factor configuration parity, and immutable deployment artifacts across environments.
-- 🔄 **Resilient State Machines & Idempotency:** Deterministic finite-state-machine (FSM) lifecycles, ACID transaction boundaries, and idempotent mutation handlers to prevent duplicate execution and race conditions.
-- 📜 **API Contract Governance & Schema Validation:** Strict boundary validation (Zod/Pydantic), versioned OpenAPI specifications, and fail-fast payload sanitization at every service ingress.
-- 🔐 **Secrets Management & Least-Privilege Access:** Environment-isolated secret injection, short-lived scoped tokens, and strict RBAC enforcement across services and CI/CD runners.
-- 🗄️ **Database Resilience & Migration Safety:** Version-controlled forward-only schema migrations, indexed spatial/relational queries, and zero-downtime rollback readiness.
-- 🚦 **Graceful Degradation & Fault Isolation:** Circuit-breaker patterns, bounded retries with exponential backoff, and fallback states to keep core user journeys available under partial failures.
-- 🔍 **Supply-Chain & Dependency Hygiene:** Automated vulnerability scanning, pinned lockfiles, and minimal third-party attack surface across frontend, mobile, and backend builds.
-- 🎯 **Event-Driven Decoupling & Async Workflows:** Asynchronous job queues, webhook signature verification, and outbox-pattern reliability for non-blocking background processing.
-- 🧭 **Distributed Tracing & Telemetry Correlation:** End-to-end request correlation IDs, OpenTelemetry instrumentation, and latency budgeting across client, gateway, and datastore layers.
-- ♿ **Accessibility & Inclusive UX Engineering:** Semantic HTML landmarks, keyboard-navigable controls, WCAG AA contrast compliance, and screen-reader-friendly mobile semantics.
-- 🚀 **Progressive Delivery & Feature Flagging:** Trunk-based integration, canary rollouts, and runtime feature toggles for safe, reversible production releases.
-- 🧠 **Deterministic AI & Guardrail Engineering:** Structured schema-constrained outputs, prompt-injection sanitization, and human-in-the-loop checkpoints for autonomous agent workflows.
-- ⚖️ **FinTech & Escrow Consistency:** Double-entry ledger invariants, atomic balance locks, and reconciliation checks to guarantee zero-drift financial state.
-- 📡 **Offline-First & Optimistic Synchronization:** Local SQLite persistence queues, conflict-aware delta sync, and optimistic UI updates for resilient mobile experiences under flaky networks.
-- 🧹 **Clean Code & Maintainable Refactoring:** Single-responsibility modules, explicit error boundaries, and continuous technical-debt reduction without over-engineering.
-- 🛡️ **Defense-in-Depth Rate Limiting & Abuse Prevention:** Multi-layer throttling at edge and application boundaries, sliding-window quotas, and anomaly-aware request filtering.
-- 📍 **Geospatial & Hyperlocal Indexing:** Spatial R-Tree/GiST indexing with PostGIS, radius-bounded proximity queries, and coordinate precision privacy masking.
-- 🔏 **Cryptographic Integrity & Payload Signing:** HMAC-SHA256 webhook verification, tamper-evident token signatures, and strict constant-time secret comparison.
-- ⏱️ **SLA-Driven Caching & Edge Invalidation:** Multi-tier cache hierarchies (CDN, Redis, in-memory), stale-while-revalidate policies, and tag-based cache invalidation.
-- 🔄 **Zero-Downtime Blue/Green Deployments:** Health-check gated traffic cutovers, graceful SIGTERM connection draining, and instant rollback capability for uninterrupted availability.
-- 📈 **Capacity Planning & Resource Budgeting:** Explicit connection-pool sizing, memory-bounded stream processing, and proactive bottleneck profiling under load.
-- 🧩 **Modular Monolith & Evolutionary Boundaries:** Cohesive domain modules with explicit internal interfaces, enabling independent scaling or service extraction only when justified.
-- 🛟 **Disaster Recovery & Automated Backup Drills:** Scheduled encrypted snapshots, point-in-time recovery (PITR) verification, and documented RPO/RTO runbooks.
-- 🕵️ **Privacy by Design & Data Minimization:** PII redaction in logs, strict retention policies, and purpose-scoped data collection aligned with modern privacy standards.
-- 🚨 **Incident Response & Blameless Postmortems:** Defined severity tiers, rapid containment playbooks, and root-cause analysis to turn every outage into systemic resilience.
-- 📝 **Living Documentation & Architecture Decision Records (ADRs):** Versioned decision logs, auto-synced API specs, and concise runbooks kept alongside source code.
+| Pillar | Core Practices |
+| :--- | :--- |
+| 🏗️ **Architecture & Data** | Clean Architecture / DDD, modular monoliths, finite-state-machine lifecycles, ACID idempotency, strict schema validation (Zod/Pydantic), PostGIS spatial indexing, and offline-first sync. |
+| 🛡️ **Security & Privacy** | Zero-trust OWASP hardening, parameterized queries, RBAC & least-privilege secrets, HMAC-SHA256 signing, rate limiting, Cloudflare Tunnel (TLSv1.3), and privacy by design. |
+| 🚀 **DevOps & Reliability** | Multi-stage Docker & IaC, zero-downtime deployments, feature flagging, forward-only DB migrations, multi-tier caching, circuit breakers, OpenTelemetry tracing, and backup/DR drills. |
+| 🧪 **Quality & Applied AI** | Automated test pyramid & CI gates, immutable audit trails, WCAG AA accessibility, ADRs & living docs, supply-chain hygiene, and deterministic schema-constrained AI guardrails. |
 
 ---
 
